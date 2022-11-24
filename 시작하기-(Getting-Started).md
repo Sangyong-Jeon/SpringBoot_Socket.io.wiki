@@ -109,10 +109,10 @@ namespace.broadcast("room", "message", "bar arg");
 
 # 전체 예제 코드
 
-## `ServerConfig.java`
+## `SocketServerConfig.java`
 ```java
 @Configuration
-public class ServerConfig {
+public class SocketServerConfig {
 
     @Bean
     public EngineIoServer engineIoServer() {
