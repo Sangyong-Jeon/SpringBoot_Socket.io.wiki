@@ -164,3 +164,26 @@ public class SocketController {
     }
 }
 ```
+
+<br>
+
+# 테스트
+
+Socket.IO를 테스트 할 수 있는 사이트로 들어간다. [(링크)](https://www.piesocket.com/socketio-tester)
+
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/80039556/203831822-94a42d21-507c-4256-b59c-9254ef841a61.png">
+
+Spring Boot를 실행시키고 http://localhost:8080 으로 연결을 시도한다.
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/80039556/203831857-bc77b799-23a6-42c9-88d2-e55c5e142c7e.png">
+
+연결 성공이 정상적으로 출력되고, 'message' 이벤트로 값은 'bar arg'를 바로 받게된다.
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/80039556/203832274-3225736f-d2bc-416c-ad32-278b61a6492d.png">
+
+'message' 이벤트로 'Spring Boot Test'를 보내본다.
+
+<img width="257" alt="image" src="https://user-images.githubusercontent.com/80039556/203832339-02d50788-d99c-4a34-806c-3afd89db1ce2.png">
+
+서버에서 정상적으로 받아서 출력하게 된다.
+
