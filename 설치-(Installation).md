@@ -10,7 +10,7 @@ implementation 'io.socket:socket.io-server:4.0.1'
 
 ## Maven
 
-`pom.xml`에 following dependency를 추가합니다.
+`pom.xml`에 다음 dependency를 추가합니다.
 
 ```java
 <dependencies>
