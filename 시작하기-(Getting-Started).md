@@ -1,5 +1,3 @@
-# 시작하기 (Getting Started)
-
 ## 컨트롤러와 설정파일 (Example Controller , Config)
 먼저 `EngineIoServer`를 설정하는 클래스 파일을 생성합니다.
 
