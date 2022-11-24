@@ -169,21 +169,16 @@ public class SocketController {
 
 # 테스트
 
-Socket.IO를 테스트 할 수 있는 사이트로 들어간다. [(링크)](https://www.piesocket.com/socketio-tester)
+Google Chrome 확장 프로그램인 [Socket.IO Test Client](https://chrome.google.com/webstore/detail/socketio-test-client/ophmdkgfcjapomjdpfobjfbihojchbko/related) 를 설치하여 테스트한다.
 
-<img width="550" alt="image" src="https://user-images.githubusercontent.com/80039556/203831822-94a42d21-507c-4256-b59c-9254ef841a61.png">
+<img width="717" alt="image" src="https://user-images.githubusercontent.com/80039556/203833452-188cf6b1-efb2-413f-a365-d5f2f61657fc.png">
 
-Spring Boot를 실행시키고 http://localhost:8080 으로 연결을 시도한다.
+http://localhost:8080 에 연결을 시도하면 성공했다고 잘 출력이 되며 곧바로 'message' 이벤트와 값으로 'bar arg', 1이 잘 출력된다.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/80039556/203831857-bc77b799-23a6-42c9-88d2-e55c5e142c7e.png">
+이는 예제코드에서 새로운 연결을 수신받으면 'connection' 이벤트를 실행하도록 되어있는데 그 안에 `socket.send("message", "bar arg", 1);` 코드로 인해 클라이언트로 곧바로 해당 이벤트와 값을 보낸 것이다.
 
-연결 성공이 정상적으로 출력되고, 'message' 이벤트로 값은 'bar arg'를 바로 받게된다.
+<img width="721" alt="image" src="https://user-images.githubusercontent.com/80039556/203833884-a99c5ca8-6444-4253-80fb-78c6ede2c5e9.png">
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/80039556/203832274-3225736f-d2bc-416c-ad32-278b61a6492d.png">
+클라이언트에서 'message' 이벤트와 '스프링 부트 테스트' 값을 보내면 다음과 같이 정상적으로 서버에서 출력된 모습을 볼 수 있다.
 
-'message' 이벤트로 'Spring Boot Test'를 보내본다.
-
-<img width="257" alt="image" src="https://user-images.githubusercontent.com/80039556/203832339-02d50788-d99c-4a34-806c-3afd89db1ce2.png">
-
-서버에서 정상적으로 받아서 출력하게 된다.
-
+<img width="1214" alt="image" src="https://user-images.githubusercontent.com/80039556/203834040-f85f4a52-f85e-4e38-93c5-4e9840b1fe5d.png">
