@@ -138,6 +138,7 @@ public class SocketServerConfig {
 
         // 'bar arg' 인수가 있는 'message' 이벤트를 'room' 방에 방송
         namespace.broadcast("room", "message", "bar arg");
+
         return engineIoServer;
     }
 }
